@@ -60,6 +60,6 @@ PerCap--The per capita growth rate of the mean KDE
 
 (4) Getting started working with the project:
 
-To construct Figs. 4 and 5, construct the KDEs in the RadiocabonDataCode directory. Next, combine the files into the format of the file named NARecessions.csv in the ModelCalibration directory. Next, run the python code in the Model Calibration directory. 
+To construct Figs. 4 and 5, construct the KDEs in the RadiocabonDataCode directory. Next, combine the files into the format of the file named NARecessions.csv in the ModelCalibration directory. Next, run the python code in the Model Calibration directory. Once the python code has been run, see the appropriate csv files in the plotting directory and run the r-coded titledOvershootCol.R. For ease of replication, the appropriate csv files are already in the plotting directory. The python code also produces Figure 4 directly; all pdfs produced ave to the FitResults_NAR directory (unless one changes the name). 
 
 To Construct Figs. 2 and 3, run the Julia code in the ModelCode directory. 
